@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Street Light Complaint</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="citizen-bg">
+
+<div class="page">
+
+  <h2>💡 Smart Street Light Complaint System</h2>
+  <p class="subtitle">Municipal Corporation – Citizen Portal</p>
+
+  <div class="card">
+    <form id="complaintForm">
+
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="text" id="street" placeholder="Street Name" required>
+      <input type="text" id="area" placeholder="Area" required>
+
+      <input type="number" id="lat" placeholder="Latitude" step="any" required>
+      <input type="number" id="lng" placeholder="Longitude" step="any" required>
+
+      <textarea id="issue" placeholder="Problem Description" required></textarea>
+
+      <button type="submit">Submit Complaint</button>
+    </form>
+
+    <div id="successBox" class="hidden">
+      ✅ Complaint Submitted  
+      <br><br>
+      <a href="admin.html">
+        <button>Go to Admin Panel</button>
+      </a>
+    </div>
+  </div>
+
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>

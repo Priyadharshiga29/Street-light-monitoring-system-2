@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Live Street Light Tracking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="track-bg">
+
+<header class="track-header">
+  🚨 Live Issue Tracking – Street Light Failure
+</header>
+
+<section class="track-info">
+  <p>
+    <span class="pulse"></span>
+    Maintenance required at the following location
+  </p>
+</section>
+
+<div class="map-container">
+  <iframe id="map" loading="lazy"></iframe>
+</div>
+
+<footer class="track-footer">
+  Status: <b>Pending Repair</b> | Department: Electrical Maintenance
+</footer>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const lat = params.get("lat");
+const lng = params.get("lng");
+
+document.getElementById("map").src =
+  `https://www.google.com/maps?q=${lat},${lng}&output=embed`;
+</script>
+
+</body>
+</html>

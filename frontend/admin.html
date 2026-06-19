@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="admin-bg">
+
+<div class="page">
+
+  <h2>🏛️ Admin Dashboard</h2>
+  <p class="subtitle">Street Light Maintenance System</p>
+
+  <div class="card admin-card">
+    <p><b>Name:</b> <span id="n"></span></p>
+    <p><b>Street:</b> <span id="s"></span></p>
+    <p><b>Area:</b> <span id="a"></span></p>
+
+    <div class="status">🚨 Not Working</div>
+
+    <a id="trackBtn">
+      <button>Track Location</button>
+    </a>
+  </div>
+
+</div>
+
+<script>
+const data = JSON.parse(localStorage.getItem("complaint"));
+if (data) {
+  n.textContent = data.name;
+  s.textContent = data.street;
+  a.textContent = data.area;
+  trackBtn.href = `track.html?lat=${data.lat}&lng=${data.lng}`;
+}
+</script>
+
+</body>
+</html>
